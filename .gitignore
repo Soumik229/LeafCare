@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dataset/
+leafcare.db
+.env
+.streamlit/secrets.toml
+app_backup.py
+requirements_backup.txt
